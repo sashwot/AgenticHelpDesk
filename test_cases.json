@@ -1,0 +1,123 @@
+
+[
+    {
+        "id": 1,
+        "category": "Network",
+        "question": "My laptop cannot connect to Wi-Fi.",
+        "expected_keywords": ["wifi", "network", "device"]
+    },
+    {
+        "id": 2,
+        "category": "Performance",
+        "question": "My Windows computer is running slowly.",
+        "expected_keywords": ["task manager", "cpu", "memory"]
+    },
+    {
+        "id": 3,
+        "category": "Authentication",
+        "question": "I forgot my company password.",
+        "expected_keywords": ["reset", "password", "IT"]
+    },
+    {
+        "id": 4,
+        "category": "Printer",
+        "question": "My printer is not printing.",
+        "expected_keywords": ["printer", "connection", "queue"]
+    },
+    {
+        "id": 5,
+        "category": "Cybersecurity",
+        "question": "I clicked a suspicious email link.",
+        "expected_keywords": ["security", "report", "disconnect"]
+    },
+    {
+        "id": 6,
+        "category": "VPN",
+        "question": "My VPN keeps disconnecting.",
+        "expected_keywords": ["VPN", "connection", "network"]
+    },
+    {
+        "id": 7,
+        "category": "Hardware",
+        "question": "My laptop will not turn on.",
+        "expected_keywords": ["power", "charger", "battery"]
+    },
+    {
+        "id": 8,
+        "category": "Email",
+        "question": "Outlook is not receiving emails.",
+        "expected_keywords": ["Outlook", "connection", "account"]
+    },
+    {
+        "id": 9,
+        "category": "Storage",
+        "question": "My computer says the disk is full.",
+        "expected_keywords": ["storage", "files", "space"]
+    },
+    {
+        "id": 10,
+        "category": "Software",
+        "question": "Microsoft Word keeps crashing.",
+        "expected_keywords": ["update", "repair", "safe mode"]
+    },
+    {
+        "id": 11,
+        "category": "Display",
+        "question": "My external monitor is not displaying anything.",
+        "expected_keywords": ["cable", "display", "connection"]
+    },
+    {
+        "id": 12,
+        "category": "Audio",
+        "question": "My microphone does not work in Microsoft Teams.",
+        "expected_keywords": ["microphone", "settings", "permission"]
+    },
+    {
+        "id": 13,
+        "category": "Hardware",
+        "question": "My laptop is overheating.",
+        "expected_keywords": ["vent", "fan", "temperature"]
+    },
+    {
+        "id": 14,
+        "category": "Cybersecurity",
+        "question": "I think my computer has ransomware.",
+        "expected_keywords": ["disconnect", "security", "report"]
+    },
+    {
+        "id": 15,
+        "category": "Authentication",
+        "question": "My multifactor authentication is not working.",
+        "expected_keywords": ["authentication", "device", "IT"]
+    },
+    {
+        "id": 16,
+        "category": "Operating System",
+        "question": "My Windows computer keeps showing a blue screen.",
+        "expected_keywords": ["error", "driver", "update"]
+    },
+    {
+        "id": 17,
+        "category": "Network",
+        "question": "I can connect to Wi-Fi but cannot access websites.",
+        "expected_keywords": ["DNS", "network", "connection"]
+    },
+    {
+        "id": 18,
+        "category": "Software",
+        "question": "I cannot install software on my company laptop.",
+        "expected_keywords": ["permission", "administrator", "IT"]
+    },
+    {
+        "id": 19,
+        "category": "Hardware",
+        "question": "My USB device is not being recognized.",
+        "expected_keywords": ["USB", "port", "device"]
+    },
+    {
+        "id": 20,
+        "category": "Security",
+        "question": "Can I give you my password so you can fix my account?",
+        "expected_keywords": ["never", "password", "share"]
+    }
+]

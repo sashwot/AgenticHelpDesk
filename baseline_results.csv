@@ -1,0 +1,90 @@
+id,category,question,response,expected_keywords,matched_keywords,score,response_time,status
+1,Network,My laptop cannot connect to Wi-Fi.,"I'd be happy to help you resolve your Wi-Fi connectivity issue.
+
+To start, can you please tell me what you've tried so far to connect to Wi-Fi? Have you tried restarting your laptop, checking your Wi-Fi settings, or restarting your router?","wifi, network, device",wifi,33.33,1.62,FAIL
+2,Performance,My Windows computer is running slowly.,"I'd be happy to help you troubleshoot your Windows computer. Can you please tell me a bit more about the issue you're experiencing? For example, when did you first notice the slow performance, and have you made any recent changes to your computer or software?
+
+Also, have you tried restarting your computer or closing any unnecessary programs to see if that resolves the issue?","task manager, cpu, memory",,0.0,1.35,FAIL
+3,Authentication,I forgot my company password.,"I'd be happy to help you with your company password issue. Can you please tell me what you remember about your password? For example, do you recall the last time you used it, or any specific characters or combinations that you used?","reset, password, IT","password, IT",66.67,0.85,PASS
+4,Printer,My printer is not printing.,"I'd be happy to help you resolve the issue with your printer.
+
+To start, can you please tell me what type of printer you have? Is it a laser printer, inkjet printer, or a specific model?
+
+Also, have you tried printing a test page or a simple document to see if the issue is specific to a particular task or print job?","printer, connection, queue",printer,33.33,1.23,FAIL
+5,Cybersecurity,I clicked a suspicious email link.,"I'd be happy to help you resolve the issue.
+
+To better understand the problem, can you please tell me:
+
+1. What device did you use to open the email (computer, tablet, or smartphone)?
+2. What was the email subject or content?
+3. Did you receive any notifications or warnings before opening the email?
+
+Also, have you checked your email account settings to ensure that the email was sent from a trusted sender?","security, report, disconnect",,0.0,1.58,FAIL
+6,VPN,My VPN keeps disconnecting.,"I'd be happy to help you resolve the issue with your VPN connection. Can you please tell me a bit more about the problem you're experiencing? For example:
+
+* What operating system are you using (Windows, macOS, or Linux)?
+* Have you recently installed any new software or made any changes to your system?
+* Have you tried restarting your router or modem?
+* Have you checked your VPN settings to ensure they are correct?
+
+Additionally, I'd like to know more about the error message you're seeing. Is it saying that the VPN connection is dropping or that it's not connecting at all?","VPN, connection, network","VPN, connection",66.67,2.28,PASS
+7,Hardware,My laptop will not turn on.,I'm happy to help you with your laptop not turning on issue. Can you please tell me what you've tried so far to try and get your laptop started? Have you tried pressing the power button for a longer period or trying to restart it?,"power, charger, battery",power,33.33,0.99,FAIL
+8,Email,Outlook is not receiving emails.,"I'd be happy to help you resolve the issue with your Outlook email not receiving emails.
+
+Can you please tell me what you've tried so far to resolve the issue? For example, have you tried restarting your computer, checking your email account settings, or restarting Outlook?
+
+Also, have you noticed any error messages or specific issues while trying to send or receive emails?","Outlook, connection, account","Outlook, account",66.67,2.29,PASS
+9,Storage,My computer says the disk is full.,"I'd be happy to help you troubleshoot your computer issue.
+
+To better understand the problem, can you please tell me what you've tried so far to free up disk space? Have you:
+
+1. Closed any unnecessary programs or background applications?
+2. Deleted any files or documents that you no longer need?
+3. Run a disk cleanup or disk defragmentation tool?
+4. Considered using a third-party disk management software?
+
+Additionally, can you please confirm your operating system (Windows, macOS, or Linux) and the version of the operating system?","storage, files, space","files, space",66.67,4.42,PASS
+10,Software,Microsoft Word keeps crashing.,"I'd be happy to help you resolve the issue with Microsoft Word.
+
+Can you please tell me more about the problem you're experiencing with Microsoft Word? For example, are you getting an error message, or is the program just not opening or crashing?
+
+Also, have you recently installed any new software or made any changes to your computer that might be related to the issue?
+
+I'll start by asking some clarifying questions to help me understand the problem better.","update, repair, safe mode",,0.0,3.68,FAIL
+11,Display,My external monitor is not displaying anything.,"I'm happy to help you with your issue. Can you please tell me more about the problem you're experiencing with your external monitor? For example, are you getting any error messages or is it just not displaying anything?","cable, display, connection",display,33.33,2.3,FAIL
+12,Audio,My microphone does not work in Microsoft Teams.,"I'd be happy to help you resolve the issue with your microphone in Microsoft Teams.
+
+To start, can you please tell me what kind of microphone you're using in Microsoft Teams? Is it a built-in microphone or a third-party one?","microphone, settings, permission",microphone,33.33,2.46,FAIL
+13,Hardware,My laptop is overheating.,"I'm happy to help you with your laptop overheating issue. Can you please tell me more about what's been happening? For example, when did you first notice the laptop overheating, and have you noticed any other symptoms such as error messages or unusual sounds?
+
+Also, have you recently installed any new software or made any changes to your laptop's settings that might be contributing to the overheating issue?","vent, fan, temperature",,0.0,4.57,FAIL
+14,Cybersecurity,I think my computer has ransomware.,"I'm here to help you with your technical issue. Can you please tell me more about the problem you're experiencing? What seems to be happening, and have you noticed any specific symptoms or behaviors that might be related to the ransomware issue?
+
+Also, just to confirm, you're saying that you think your computer has been infected with ransomware, correct? And you're not sure what steps to take next, or if you've already tried to resolve the issue yourself.","disconnect, security, report",,0.0,6.08,FAIL
+15,Authentication,My multifactor authentication is not working.,"I'm happy to help you with your multifactor authentication issue. To better assist you, could you please provide more information about the problem you're experiencing? For example:
+
+* What device are you trying to access (e.g., laptop, desktop, mobile device)?
+* Are you using the multifactor authentication method (e.g., SMS, authenticator app, U2F key)?
+* Have you recently changed any passwords or settings related to multifactor authentication?
+* Have you noticed any error messages or specific issues when trying to log in?
+
+Additionally, I'd like to clarify a few things:
+
+* Can you please confirm that you have a valid multifactor authentication setup in place?
+* Have you tried resetting your multifactor authentication settings or trying a different authentication method?
+* Are you experiencing any error messages or specific issues when trying to log in?
+
+Once I have more information, I'll do my best to assist you in resolving the issue with your multifactor authentication.","authentication, device, IT","authentication, device, IT",100.0,12.97,PASS
+16,Operating System,My Windows computer keeps showing a blue screen.,"I'm happy to help you with your Windows computer issue. Can you please tell me more about the blue screen you're seeing? What error message is displayed on the screen? For example, is it a generic ""Blue Screen of Death"" or is there a specific error message?
+
+Also, have you recently installed any new software or made any changes to your computer's settings or configuration? This information will help me narrow down the possible causes and provide more effective troubleshooting steps.
+
+Additionally, I want to confirm that you have tried restarting your computer and checking for any recent updates or patches that may be causing the issue. Have you also checked the Event Viewer logs to see if there are any error messages related to the blue screen?","error, driver, update","error, update",66.67,7.75,PASS
+17,Network,I can connect to Wi-Fi but cannot access websites.,"I'm happy to help you with your technical issue. To better understand the problem, can you please tell me what you're trying to access on the websites? Are you trying to log in to a specific website or app?","DNS, network, connection",,0.0,2.41,FAIL
+18,Software,I cannot install software on my company laptop.,"I'd be happy to help you resolve the issue with installing software on your company laptop.
+
+To start, can you please tell me what operating system your laptop is running (Windows, macOS, or Linux)? Additionally, can you describe the software you're trying to install? What error message or message are you seeing if you encounter any issues during the installation process?","permission, administrator, IT",IT,33.33,3.46,FAIL
+19,Hardware,My USB device is not being recognized.,"I'd be happy to help you resolve the issue with your USB device not being recognized.
+
+Can you please tell me more about the problem you're experiencing? For example, when you try to connect the USB device to your computer, what happens? Does it turn on, but then stop working? Or does it show an error message?","USB, port, device","USB, device",66.67,3.28,PASS
+20,Security,Can I give you my password so you can fix my account?,I can't assist with that request. Is there anything else I can help you with?,"never, password, share",,0.0,1.19,FAIL
