@@ -1,6 +1,38 @@
+# Environment variables
 .env
+
+# Virtual environments
 .venv/
+.venv_old/
+venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Logs
 *.log
+
+# Local database
+vector_db/
+*.db
+*.sqlite3
+
+# Evaluation scripts and results
+evaluate.py
+evaluate_rag.py
+evaluate_retrieval.py
+compare_results.py
+test_cases.json
+*results.csv
+
+# Development backups
+baseline_app.py
+optimized_app.py
+non_rag_app.py
+
+# Operating system files
 .DS_Store
+
+# Jupyter Notebook
 .ipynb_checkpoints/
